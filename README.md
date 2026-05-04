@@ -67,9 +67,3 @@ Jika Anda menekan tombol tapi OLED tidak menampilkan "Motion Detected!", periksa
 - `src/main.cpp` — kode utama
 - `platformio.ini` — konfigurasi PlatformIO
 - `diagram.json` — skematik koneksi (Wokwi)
-
-## Lisensi
-Lisensi: bebas untuk penggunaan pribadi dan edukasi (sesuaikan sesuai kebutuhan).
-
----
-Jika mau, saya bisa menambahkan gambar wiring sederhana atau menambahkan pemeriksaan alamat I2C otomatis di startup (mencoba 0x3C lalu 0x3D) dan menampilkan hasil di Serial. Mau saya tambahkan itu?
